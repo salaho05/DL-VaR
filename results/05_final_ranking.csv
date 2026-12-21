@@ -1,0 +1,11 @@
+method,rang_pinball_alpha_0.01,rang_pinball_alpha_0.05,rang_FZ0_alpha_0.01,rang_FZ0_alpha_0.05
+historique,7.67,8.4,4.33,4.27
+normale,9.87,9.07,7.4,6.53
+student,8.6,6.53,6.33,5.73
+AR-GARCH,1.27,1.0,1.4,1.27
+FHS-EWMA,2.07,2.2,1.73,2.13
+GAN,7.53,7.53,5.0,4.13
+cGAN,3.87,4.27,5.8,6.67
+cGAN-cal,4.27,6.27,4.0,5.27
+QR-NN,5.27,4.13,,
+QR-NN-cal,4.6,5.6,,

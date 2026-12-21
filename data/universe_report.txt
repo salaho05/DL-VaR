@@ -1,0 +1,4 @@
+Univers au 2010-01-01 (FinRL-Trading) : 499 titres
+Titres avec au moins un prix Yahoo : 342
+Titres avec couverture >= 98% sur 2010-01-01..2025-12-31 : 322
+Titres exclus : 177 (biais de survie résiduel, risque sous-estimé)
